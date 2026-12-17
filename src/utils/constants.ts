@@ -742,6 +742,10 @@ export const Devs = /* #__PURE__*/ Object.freeze({
 } satisfies Record<string, Dev>);
 
 export const TsCordDevs = Object.freeze({
+    imfliby: {
+        name: "imfliby",
+        id: 0n
+    },
     lethied: {
         name: "lethied",
         id: 892246841016590386n
