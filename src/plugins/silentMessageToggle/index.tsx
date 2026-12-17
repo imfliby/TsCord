@@ -20,7 +20,7 @@ import { ChatBarButton, ChatBarButtonFactory } from "@api/ChatButtons";
 import { addMessagePreSendListener, MessageSendListener, removeMessagePreSendListener } from "@api/MessageEvents";
 import { isPluginEnabled } from "@api/PluginManager";
 import { definePluginSettings, Settings } from "@api/Settings";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import definePlugin, { IconComponent, OptionType } from "@utils/types";
 import { MessageFlags } from "@vencord/discord-types/enums";
 import { React, useEffect } from "@webpack/common";
@@ -117,7 +117,7 @@ const SilentMessageToggle: ChatBarButtonFactory = ({ channel, isMainChat }) => {
 
 export default definePlugin({
     name: "SilentMessageToggle",
-    authors: [Devs.Nuckyz, Devs.CatNoir, EquicordDevs.Z1xus],
+    authors: [Devs.Nuckyz, Devs.CatNoir, TsCordDevs.Z1xus],
     description: "Adds a button to the chat bar to toggle sending a silent message.",
     dependencies: ["ChatInputButtonAPI", "MessageEventsAPI"],
     tags: ["Chat", "Utility"],

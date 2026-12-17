@@ -8,7 +8,7 @@ import { isPluginEnabled, plugins } from "@api/PluginManager";
 import { Button } from "@components/Button";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { Logger } from "@utils/Logger";
-import { isEquicordGuild, isEquicordSupport } from "@utils/misc";
+import { isTsCordGuild, isTsCordSupport } from "@utils/misc";
 import { Message } from "@vencord/discord-types";
 import { showToast } from "@webpack/common";
 import { JSX } from "react";
@@ -24,11 +24,11 @@ export const PluginButtons = ErrorBoundary.wrap(function PluginCards({ message }
     const matchedPlugin = matchedPlugins.sort((a, b) => b.length - a.length)[0];
     const pluginData = matchedPlugin ? plugins[matchedPlugin] : null;
 
-    const isEquicord = isEquicordGuild(message.channel_id) && isEquicordSupport(message.author.id);
+    const isTsCord = isTsCordGuild(message.channel_id) && isTsCordSupport(message.author.id);
     const startsWithEnabled = msg.startsWith("enable");
     const startsWithDisabled = msg.startsWith("disable");
 
-    const shouldAddPluginButtons = pluginData && isEquicord && (startsWithEnabled || startsWithDisabled);
+    const shouldAddPluginButtons = pluginData && isTsCord && (startsWithEnabled || startsWithDisabled);
 
     if (shouldAddPluginButtons) {
         if (pluginData.required || pluginData.name.endsWith("API")) return;
@@ -53,7 +53,7 @@ export const PluginButtons = ErrorBoundary.wrap(function PluginCards({ message }
                         const success = await toggleEnabled(matchedPlugin);
                         if (success) showToast({ text: `${label}`, variant: "success" });
                     } catch (e) {
-                        new Logger("EquicordHelper").error("Error while toggling:", e);
+                        new Logger("TsCordHelper").error("Error while toggling:", e);
                         showToast({ text: `Failed to ${label.toLowerCase()}`, variant: "critical" });
                     }
                 }}

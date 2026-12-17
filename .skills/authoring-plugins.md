@@ -1,11 +1,11 @@
 # Authoring Plugins
 
-Equicord plugins go in `src/equicordplugins`. `src/plugins` holds upstream Vencord plugins; set `isModified: true` on any you change. Use `src/userplugins` for local private plugins.
+TsCord plugins go in `src/equicordplugins`. `src/plugins` holds upstream Vencord plugins; set `isModified: true` on any you change. Use `src/userplugins` for local private plugins.
 Folder names can be suffixed to limit scope, e.g. `myPlugin.desktop`. Scopes are `web, browser, discordDesktop, vesktop, equibop, desktop, dev`
 
-Use `Devs` or `EquicordDevs` from `@utils/constants` for `authors`, never inline objects.
+Use `Devs` or `TsCordDevs` from `@utils/constants` for `authors`, never inline objects.
 
-See `.rules` for the full Equicord rules.
+See `.rules` for the full TsCord rules.
 
 Look at existing plugins for examples. See the `PluginDef` interface for all available methods.
 

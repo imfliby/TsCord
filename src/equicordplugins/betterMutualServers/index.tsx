@@ -8,7 +8,7 @@ import "./styles.css";
 
 import ErrorBoundary from "@components/ErrorBoundary";
 import { Text } from "@components/Text";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import { humanFriendlyJoin } from "@utils/text";
 import definePlugin from "@utils/types";
@@ -74,7 +74,7 @@ export default definePlugin({
     name: "BetterMutualServers",
     description: "Shows roles and join dates in the Mutual Servers list.",
     tags: ["Roles", "Servers"],
-    authors: [EquicordDevs.Z1xus],
+    authors: [TsCordDevs.Z1xus],
     patches: [
         {
             find: "#{intl::USER_PROFILE_MUTUAL_GUILD_GO_TO_SERVER_A11Y_LABEL}",

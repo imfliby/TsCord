@@ -6,7 +6,7 @@
 
 import { definePluginSettings, Settings } from "@api/Settings";
 import { ConfirmModal } from "@components/ConfirmModal";
-import { Devs, EquicordDevs, GUILD_ID, SUPPORT_CHANNEL_ID, SUPPORT_CHANNEL_IDS, VC_SUPPORT_CHANNEL_IDS } from "@utils/constants";
+import { Devs, TsCordDevs, GUILD_ID, SUPPORT_CHANNEL_ID, SUPPORT_CHANNEL_IDS, VC_SUPPORT_CHANNEL_IDS } from "@utils/constants";
 import { isAnyPluginDev } from "@utils/misc";
 import definePlugin from "@utils/types";
 import { RenderModalProps } from "@vencord/discord-types";
@@ -30,7 +30,7 @@ function UnofficialGuildModal(props: RenderModalProps) {
     return (
         <ConfirmModal
             {...props}
-            title="Unofficial Equicord Server"
+            title="Unofficial TsCord Server"
             subtitle="The discord.gg/equicord invite and the server behind it do not belong to us. To avoid impersonators, please join our only official server at discord.gg/wKgT9j2xfN."
             confirmText="Leave Server"
             cancelText="Dismiss"
@@ -48,14 +48,14 @@ let clicked = false;
 let warnedUnofficial = false;
 
 export default definePlugin({
-    name: "EquicordHelper",
+    name: "TsCordHelper",
     description: "Used to provide support and fix discord caused crashes.",
     tags: ["Utility"],
     dependencies: ["MessageAccessoriesAPI"],
     authors: [
         Devs.thororen,
         Devs.nyx,
-        EquicordDevs.Naibuu,
+        TsCordDevs.Naibuu,
     ],
     required: true,
     settings,
@@ -148,8 +148,8 @@ export default definePlugin({
             if (VC_SUPPORT_CHANNEL_IDS.includes(channelId) && !clicked) {
                 return Alerts.show({
                     title: "Vencord Support Channel Warning",
-                    body: "Before asking for help. Check updates and if this issue is actually caused by Equicord!",
-                    confirmText: "Equicord Support",
+                    body: "Before asking for help. Check updates and if this issue is actually caused by TsCord!",
+                    confirmText: "TsCord Support",
                     onConfirm() {
                         NavigationRouter.transitionTo(`/channels/${GUILD_ID}/${SUPPORT_CHANNEL_ID}`);
                     },

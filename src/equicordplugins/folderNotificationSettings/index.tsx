@@ -5,7 +5,7 @@
  */
 
 import { NavContextMenuPatchCallback } from "@api/ContextMenu";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin from "@utils/types";
 import { GuildFolder } from "@vencord/discord-types";
 import { UserNotificationSetting } from "@vencord/discord-types/enums";
@@ -165,7 +165,7 @@ const notificationSettingsContext: NavContextMenuPatchCallback = (children, { fo
 export default definePlugin({
     name: "FolderNotificationSettings",
     description: "Adds notification settings to folders for bulk changes",
-    authors: [EquicordDevs.rusk],
+    authors: [TsCordDevs.rusk],
 
     contextMenus: {
         "guild-context": notificationSettingsContext,

@@ -13,7 +13,7 @@ import ErrorBoundary from "@components/ErrorBoundary";
 import { AttachmentIcon, GifIcon, ImageIcon, Microphone, StickerIcon, VideoIcon } from "@components/Icons";
 import betterActivities from "@equicordplugins/betterActivities";
 import showMeYourName from "@plugins/showMeYourName";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import { classes, pluralize } from "@utils/misc";
 import definePlugin, { OptionType } from "@utils/types";
@@ -241,7 +241,7 @@ export default definePlugin({
     description: "Shows the last message preview and timestamp in the Direct Messages list.",
     dependencies: ["MemberListDecoratorsAPI"],
     tags: ["Appearance", "Chat"],
-    authors: [Devs.prism, EquicordDevs.justjxke],
+    authors: [Devs.prism, TsCordDevs.justjxke],
     settings,
     patches: [
         {

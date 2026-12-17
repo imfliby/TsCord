@@ -9,7 +9,7 @@ import { isPluginEnabled } from "@api/PluginManager";
 import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 import showMeYourName from "@plugins/showMeYourName";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
 import { SoundboardSound, VoiceState } from "@vencord/discord-types";
 import { ChannelStore, FluxDispatcher, GuildMemberStore, GuildStore, RelationshipStore, showToast, SoundboardStore, StreamerModeStore, UserStore, VoiceStateStore } from "@webpack/common";
@@ -403,7 +403,7 @@ export default definePlugin({
     name: "OrbolayBridge",
     description: "Bridge plugin to connect Orbolay to Discord",
     tags: ["Utility", "Voice"],
-    authors: [EquicordDevs.SpikeHD],
+    authors: [TsCordDevs.SpikeHD],
     settings,
     flux: {
         SPEAKING: handleSpeaking,

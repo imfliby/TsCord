@@ -10,7 +10,7 @@ import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 import { Heading } from "@components/Heading";
 import { DeleteIcon, PlusIcon } from "@components/Icons";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import definePlugin, { OptionType } from "@utils/types";
 import { Select, TextInput, useState } from "@webpack/common";
@@ -109,7 +109,7 @@ export default definePlugin({
     name: "BetterBanReasons",
     description: "Create custom reasons to use in the Discord ban modal, and/or show a text input by default instead of the options.",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.Inbestigator, EquicordDevs.yonn2222],
+    authors: [Devs.Inbestigator, TsCordDevs.yonn2222],
 
     durationSetter: null as ((v: number) => void) | null,
 

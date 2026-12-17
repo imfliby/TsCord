@@ -26,16 +26,16 @@ export interface ButtonAction {
 }
 
 export const actions: ButtonAction[] = [
-    { id: "openEquicordSettings", label: "Open Equicord tab", callback: async () => await SettingsRouter.openUserSettings("equicord_main_panel"), registrar: "Equicord" },
-    { id: "openPluginSettings", label: "Open Plugin tab", callback: () => SettingsRouter.openUserSettings("equicord_plugins_panel"), registrar: "Equicord" },
-    { id: "openThemesSettings", label: "Open Themes tab", callback: () => SettingsRouter.openUserSettings("equicord_themes_panel"), registrar: "Equicord" },
-    { id: "openUpdaterSettings", label: "Open Updater tab", callback: () => SettingsRouter.openUserSettings("equicord_updater_panel"), registrar: "Equicord" },
-    { id: "openEquicordCloudSettings", label: "Open Cloud tab", callback: () => SettingsRouter.openUserSettings("equicord_cloud_panel"), registrar: "Equicord" },
-    { id: "openBackupSettings", label: "Open Backup & Restore tab", callback: () => SettingsRouter.openUserSettings("equicord_backup_restore_panel"), registrar: "Equicord" },
-    { id: "restartClient", label: "Restart Client", callback: () => relaunch(), registrar: "Equicord" },
-    { id: "openQuickCSSFile", label: "Open Quick CSS File", callback: () => VencordNative.quickCss.openEditor(), registrar: "Equicord" },
-    { id: "openSettingsFolder", label: "Open Settings Folder", callback: async () => showItemInFolder(await VencordNative.settings.getSettingsDir()), registrar: "Equicord" },
-    { id: "openInGithub", label: "Open in Github", callback: async () => VencordNative.native.openExternal(await getRepo()), registrar: "Equicord" },
+    { id: "openTsCordSettings", label: "Open TsCord tab", callback: async () => await SettingsRouter.openUserSettings("equicord_main_panel"), registrar: "TsCord" },
+    { id: "openPluginSettings", label: "Open Plugin tab", callback: () => SettingsRouter.openUserSettings("equicord_plugins_panel"), registrar: "TsCord" },
+    { id: "openThemesSettings", label: "Open Themes tab", callback: () => SettingsRouter.openUserSettings("equicord_themes_panel"), registrar: "TsCord" },
+    { id: "openUpdaterSettings", label: "Open Updater tab", callback: () => SettingsRouter.openUserSettings("equicord_updater_panel"), registrar: "TsCord" },
+    { id: "openTsCordCloudSettings", label: "Open Cloud tab", callback: () => SettingsRouter.openUserSettings("equicord_cloud_panel"), registrar: "TsCord" },
+    { id: "openBackupSettings", label: "Open Backup & Restore tab", callback: () => SettingsRouter.openUserSettings("equicord_backup_restore_panel"), registrar: "TsCord" },
+    { id: "restartClient", label: "Restart Client", callback: () => relaunch(), registrar: "TsCord" },
+    { id: "openQuickCSSFile", label: "Open Quick CSS File", callback: () => VencordNative.quickCss.openEditor(), registrar: "TsCord" },
+    { id: "openSettingsFolder", label: "Open Settings Folder", callback: async () => showItemInFolder(await VencordNative.settings.getSettingsDir()), registrar: "TsCord" },
+    { id: "openInGithub", label: "Open in Github", callback: async () => VencordNative.native.openExternal(await getRepo()), registrar: "TsCord" },
 
     {
         id: "openInBrowser", label: "Open in Browser", callback: async () => {
@@ -52,7 +52,7 @@ export const actions: ButtonAction[] = [
                     position: "bottom"
                 });
             }
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     },
 
     {
@@ -77,7 +77,7 @@ export const actions: ButtonAction[] = [
             if (choice && enabled) {
                 return togglePlugin(choice, enabled.id === "enable");
             }
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     },
 
     {
@@ -102,7 +102,7 @@ export const actions: ButtonAction[] = [
                     position: "bottom"
                 });
             }
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     },
 
     {
@@ -114,7 +114,7 @@ export const actions: ButtonAction[] = [
                 variant: "success",
                 position: "bottom"
             });
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     },
 
     {
@@ -123,7 +123,7 @@ export const actions: ButtonAction[] = [
 
             if (isOutdated) {
                 setTimeout(() => showNotification({
-                    title: "A Equicord update is available!",
+                    title: "A TsCord update is available!",
                     body: "Click here to view the update",
                     permanent: true,
                     noPersist: true,
@@ -137,7 +137,7 @@ export const actions: ButtonAction[] = [
                     position: "bottom"
                 });
             }
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     },
 
     {
@@ -157,7 +157,7 @@ export const actions: ButtonAction[] = [
             if (choice) {
                 NavigationRouter.transitionToGuild(choice.id);
             }
-        }, registrar: "Equicord"
+        }, registrar: "TsCord"
     }
 ];
 

@@ -17,7 +17,7 @@
 */
 
 import { definePluginSettings } from "@api/Settings";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
 import type { Channel, Message } from "@vencord/discord-types";
 import { ChannelStore, GuildMemberStore, UserStore } from "@webpack/common";
@@ -68,7 +68,7 @@ export default definePlugin({
     name: "NoReplyMention",
     description: "Disables reply pings by default",
     tags: ["Chat", "Notifications"],
-    authors: [Devs.DustyAngel47, Devs.rae, Devs.pylix, Devs.outfoxxed, EquicordDevs.Rockykln],
+    authors: [Devs.DustyAngel47, Devs.rae, Devs.pylix, Devs.outfoxxed, TsCordDevs.Rockykln],
     settings,
 
     shouldMention(message: Message, isHoldingShift: boolean) {

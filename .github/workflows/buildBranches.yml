@@ -31,9 +31,9 @@ permissions:
 
 jobs:
     Build:
-        name: Build Equicord
+        name: Build TsCord
         runs-on: ubuntu-latest
-        if: github.repository == 'Equicord/Equicord'
+        if: github.repository == 'TsCord/TsCord'
 
         steps:
             - uses: actions/checkout@v6
@@ -59,7 +59,7 @@ jobs:
               if: github.ref_name != 'bun'
               run: |
                   pnpm generatePluginJson dist/plugins.json
-                  pnpm generateEquicordPluginJson dist/equicordplugins.json
+                  pnpm generateTsCordPluginJson dist/equicordplugins.json
                   pnpm generateVencordPluginJson dist/vencordplugins.json
                   pnpm generateDevsList dist/devs.json
 
@@ -83,7 +83,7 @@ jobs:
               if: github.ref_name == 'bun'
               run: |
                   bun run generatePluginJson dist/plugins.json
-                  bun run generateEquicordPluginJson dist/equicordplugins.json
+                  bun run generateTsCordPluginJson dist/equicordplugins.json
                   bun run generateVencordPluginJson dist/vencordplugins.json
                   bun run generateDevsList dist/devs.json
 
@@ -111,7 +111,7 @@ jobs:
                   find . -size 0 -delete
 
                   mkdir -p userscript
-                  mv Equicord.user.* userscript/
+                  mv TsCord.user.* userscript/
                   mv desktop.asar desktop/
                   mv equibop.asar equibop/
                   mv extension-*.zip browser/

@@ -4,13 +4,13 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin from "@utils/types";
 
 export default definePlugin({
     name: "BetterPollDetails",
     description: "Shows poll percentages and vote counts before voting or expiration without disabling the ability to vote",
-    authors: [EquicordDevs.lethied],
+    authors: [TsCordDevs.lethied],
     tags: ["Chat", "Utility"],
     patches: [
         {

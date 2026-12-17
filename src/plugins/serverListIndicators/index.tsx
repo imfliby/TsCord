@@ -22,7 +22,7 @@ import { addServerListElement, removeServerListElement, ServerListItem, ServerLi
 import { definePluginSettings } from "@api/Settings";
 import { FriendsIcon, ServerIcon } from "@components/Icons";
 import { Text } from "@components/Text";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import definePlugin, { OptionType } from "@utils/types";
 import { GuildStore, PresenceStore, RelationshipStore, UserGuildJoinRequestStore, useStateFromStores } from "@webpack/common";
@@ -96,7 +96,7 @@ export default definePlugin({
     name: "ServerListIndicators",
     description: "Add online friend count or server count in the server list",
     tags: ["Servers", "Appearance"],
-    authors: [Devs.Rini, EquicordDevs.Panniku],
+    authors: [Devs.Rini, TsCordDevs.Panniku],
     dependencies: ["ServerListAPI"],
     settings,
 

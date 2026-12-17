@@ -1,6 +1,6 @@
-# Equicord Types
+# TsCord Types
 
-Typings for Equicord's api, published to npm
+Typings for TsCord's api, published to npm
 
 ```sh
 npm i @equicord/types

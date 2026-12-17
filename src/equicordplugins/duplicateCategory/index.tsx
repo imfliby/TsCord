@@ -9,7 +9,7 @@ import "./styles.css";
 import { findGroupChildrenByChildId, NavContextMenuPatchCallback } from "@api/ContextMenu";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { CopyIcon } from "@components/Icons";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import definePlugin from "@utils/types";
 import type { Channel, RenderModalProps } from "@vencord/discord-types";
@@ -152,7 +152,7 @@ export default definePlugin({
     name: "DuplicateCategory",
     description: "Adds an option to duplicate a category with the same permissions.",
     tags: ["Utility"],
-    authors: [EquicordDevs.lethied],
+    authors: [TsCordDevs.lethied],
     contextMenus: {
         "channel-context": patchCategoryMenu,
         "channel-category-context": patchCategoryMenu

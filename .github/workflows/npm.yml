@@ -10,7 +10,7 @@ permissions:
 
 jobs:
     npm:
-        if: github.repository == 'Equicord/Equicord'
+        if: github.repository == 'TsCord/TsCord'
         runs-on: ubuntu-latest
 
         steps:
@@ -26,7 +26,7 @@ jobs:
             - name: Run Tests
               run: pnpm test
 
-            - name: Build Equicord Types
+            - name: Build TsCord Types
               run: pnpm generateTypes
 
             - name: Publish NPM Packages

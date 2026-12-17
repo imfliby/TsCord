@@ -7,7 +7,7 @@
 import "./styles.css";
 
 import { Button } from "@components/Button";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import { getIntlMessage, openUserProfile } from "@utils/discord";
 import definePlugin from "@utils/types";
 import { React, RelationshipStore, TextInput, UserStore } from "@webpack/common";
@@ -30,7 +30,7 @@ export default definePlugin({
     name: "BetterBlockedUsers",
     description: "Allows you to search in blocked users list, make names selectable in settings, skips blocked profile prompt, and groups blocked / ignored messages.",
     tags: ["Appearance", "Shortcuts"],
-    authors: [EquicordDevs.TheArmagan],
+    authors: [TsCordDevs.TheArmagan],
     patches: [
         {
             find: "`forum-post-action-bar-",

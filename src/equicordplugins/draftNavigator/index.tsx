@@ -10,7 +10,7 @@ import { ChatBarButton, ChatBarButtonFactory } from "@api/ChatButtons";
 import { Button } from "@components/Button";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { NotesIcon as DraftIcon } from "@components/Icons";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin from "@utils/types";
 import type { Channel, RenderModalProps } from "@vencord/discord-types";
 import { ChannelRouter, ChannelStore, closeModal, DraftStore, DraftType, GuildStore, lodash, Modal, openModal, TextInput, UserStore, useState, useStateFromStores } from "@webpack/common";
@@ -145,7 +145,7 @@ const DraftChatBarButton = ErrorBoundary.wrap<Parameters<ChatBarButtonFactory>[0
 export default definePlugin({
     name: "DraftNavigator",
     description: "Search unsent drafts, preview their text, and jump to the channel.",
-    authors: [EquicordDevs.rot],
+    authors: [TsCordDevs.rot],
     tags: ["Chat", "Utility"],
     dependencies: ["ChatInputButtonAPI"],
 

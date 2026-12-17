@@ -7,7 +7,7 @@
 import { findGroupChildrenByChildId, NavContextMenuPatchCallback } from "@api/ContextMenu";
 import { definePluginSettings } from "@api/Settings";
 import ErrorBoundary from "@components/ErrorBoundary";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import { parseUrl } from "@utils/misc";
 import definePlugin, { OptionType, PluginNative } from "@utils/types";
 import { findCssClassesLazy } from "@webpack";
@@ -116,7 +116,7 @@ export default definePlugin({
     name: "OpenInMpv",
     description: "Opens video attachments and embeds in mpv.",
     tags: ["Media"],
-    authors: [EquicordDevs.greyxp1],
+    authors: [TsCordDevs.greyxp1],
     settings,
     patches: [
         {

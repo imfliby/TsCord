@@ -6,13 +6,13 @@
 
 import { addServerListElement, removeServerListElement, ServerListItem, ServerListRenderPosition } from "@api/ServerList";
 import { SearchIcon } from "@components/Icons";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin from "@utils/types";
 import { FluxDispatcher } from "@webpack/common";
 
 export default definePlugin({
     name: "ServerSearch",
-    authors: [EquicordDevs.camila314],
+    authors: [TsCordDevs.camila314],
     description: "Navigate your servers better with a quick search button",
     tags: ["Shortcuts", "Servers"],
 

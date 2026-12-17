@@ -4,10 +4,10 @@
     "private": false,
     "description": "Typescript definitions for the webpack modules of the Discord Web app",
     "license": "LGPL-3.0-or-later",
-    "author": "Equicord & Vencord Contributors",
+    "author": "TsCord & Vencord Contributors",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/Equicord/Equicord.git",
+        "url": "git+https://github.com/imfliby/TsCord.git",
         "directory": "packages/discord-types"
     },
     "type": "module",

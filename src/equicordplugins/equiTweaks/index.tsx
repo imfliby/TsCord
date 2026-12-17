@@ -12,14 +12,14 @@ import { isPluginEnabled } from "@api/PluginManager";
 import { definePluginSettings, migratePluginSettings, migratePluginToSettings } from "@api/Settings";
 import { ShieldIcon, WarningIcon } from "@components/Icons";
 import customRPC from "@plugins/customRPC";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
 import { StandingState } from "@vencord/discord-types/enums";
 import { findByCodeLazy } from "@webpack";
 import { ApplicationCommandIndexStore, Constants, ExpressionPickerStore, Menu, React, RestAPI, SafetyHubStore, SettingsRouter, UserGuildSettingsStore, UserStore, useStateFromStores, VoiceStateStore } from "@webpack/common";
 import { ComponentType } from "react";
 
-migratePluginSettings("EquiTweaks", "EquicordHelper");
+migratePluginSettings("EquiTweaks", "TsCordHelper");
 migratePluginToSettings(true, "EquiTweaks", "NoBulletPoints", "noBulletPoints");
 migratePluginToSettings(true, "EquiTweaks", "NoModalAnimation", "noModalAnimation");
 migratePluginToSettings(true, "EquiTweaks", "GuildTagSettings", "disableAdoptTagPrompt");
@@ -206,19 +206,19 @@ export default definePlugin({
     authors: [
         Devs.thororen,
         Devs.nyx,
-        EquicordDevs.Naibuu,
-        EquicordDevs.keircn,
+        TsCordDevs.Naibuu,
+        TsCordDevs.keircn,
         Devs.SerStars,
-        EquicordDevs.mart,
-        EquicordDevs.omaw,
+        TsCordDevs.mart,
+        TsCordDevs.omaw,
         Devs.Samwich,
         Devs.AutumnVN,
-        EquicordDevs.auggeeo,
-        EquicordDevs.secp192k1,
-        EquicordDevs.tie,
-        EquicordDevs.itzmeshadow999,
-        EquicordDevs.luqenov,
-        EquicordDevs.lethied
+        TsCordDevs.auggeeo,
+        TsCordDevs.secp192k1,
+        TsCordDevs.tie,
+        TsCordDevs.itzmeshadow999,
+        TsCordDevs.luqenov,
+        TsCordDevs.lethied
     ],
     settings,
     contextMenus: {

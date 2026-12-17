@@ -7,7 +7,7 @@
 import { definePluginSettings } from "@api/Settings";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { Text } from "@components/Text";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import { Margins } from "@utils/margins";
 import definePlugin, { OptionType } from "@utils/types";
 import { findCssClassesLazy } from "@webpack";
@@ -92,7 +92,7 @@ const settings = definePluginSettings({
 export default definePlugin({
     name: "AdvancedPermissions",
     description: "Show advanced permissions card by default.",
-    authors: [EquicordDevs.bastih18],
+    authors: [TsCordDevs.bastih18],
     tags: ["Utility"],
     settings,
 

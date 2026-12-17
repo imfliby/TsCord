@@ -9,7 +9,7 @@ import "./styles.css";
 import { definePluginSettings } from "@api/Settings";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { Paragraph } from "@components/Paragraph";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import { classNameFactory } from "@utils/css";
 import { useFixedTimer, useTimer } from "@utils/react";
 import { formatDuration, formatDurationMs } from "@utils/text";
@@ -137,7 +137,7 @@ export default definePlugin({
     name: "CallTimer",
     description: "Add call timers for all users in voice channels and in the connection status.",
     tags: ["Voice", "Utility"],
-    authors: [Devs.Ven, EquicordDevs.MaxHerbold, Devs.D3SOX],
+    authors: [Devs.Ven, TsCordDevs.MaxHerbold, Devs.D3SOX],
     managedStyle: alignedChatInputFix,
     settings,
 

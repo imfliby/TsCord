@@ -22,7 +22,7 @@ import { ChannelStore, GuildMemberStore, IconUtils } from "@webpack/common";
 
 import Plugins, { PluginMeta } from "~plugins";
 
-import { EQUICORD_HELPERS, EquicordDevsById, GUILD_ID, KNOWN_ISSUES_CHANNEL_ID, KNOWN_ISSUES_CHANNEL_IDS, SUPPORT_CHANNEL_ID, SUPPORT_CHANNEL_IDS, VencordDevsById } from "./constants";
+import { EQUICORD_HELPERS, TsCordDevsById, GUILD_ID, KNOWN_ISSUES_CHANNEL_ID, KNOWN_ISSUES_CHANNEL_IDS, SUPPORT_CHANNEL_ID, SUPPORT_CHANNEL_IDS, VencordDevsById } from "./constants";
 
 /**
  * Calls .join(" ") on the arguments
@@ -84,13 +84,13 @@ export function identity<T>(value: T): T {
 export const isPluginDev = (id: string) => Object.hasOwn(VencordDevsById, id);
 export const shouldShowContributorBadge = (id: string) => isPluginDev(id) && VencordDevsById[id].badge !== false;
 
-export const isEquicordPluginDev = (id: string) => Object.hasOwn(EquicordDevsById, id) || isPluginDev(id) && Object.values(Plugins).some(p =>
+export const isTsCordPluginDev = (id: string) => Object.hasOwn(TsCordDevsById, id) || isPluginDev(id) && Object.values(Plugins).some(p =>
     PluginMeta[p.name]?.folderName.startsWith("src/equicordplugins/")
     && p.authors.some(a => a.id.toString() === id)
 );
-export const shouldShowEquicordContributorBadge = (id: string) => isEquicordPluginDev(id) && (EquicordDevsById[id] ?? VencordDevsById[id]).badge !== false;
+export const shouldShowTsCordContributorBadge = (id: string) => isTsCordPluginDev(id) && (TsCordDevsById[id] ?? VencordDevsById[id]).badge !== false;
 
-export const isAnyPluginDev = (id: string) => Object.hasOwn(VencordDevsById, id) || Object.hasOwn(EquicordDevsById, id);
+export const isAnyPluginDev = (id: string) => Object.hasOwn(VencordDevsById, id) || Object.hasOwn(TsCordDevsById, id);
 
 export function pluralise(amount: number, singular: string, plural = singular + "s") {
     return amount === 1 ? `${amount} ${singular}` : `${amount} ${plural}`;
@@ -112,7 +112,7 @@ export function tryOrElse<T>(func: () => T, fallback: T): T {
     }
 }
 
-export function isEquicordGuild(id: string | null | undefined, isGuildId: boolean = false): boolean {
+export function isTsCordGuild(id: string | null | undefined, isGuildId: boolean = false): boolean {
     if (!id) return false;
     if (isGuildId) return id === GUILD_ID;
     const channel = ChannelStore.getChannel(id);
@@ -132,7 +132,7 @@ export function isKnownIssuesCategory(channelId: string | null | undefined, incl
     return channelId === KNOWN_ISSUES_CHANNEL_ID;
 }
 
-export function isEquicordSupport(userId: string | null | undefined): boolean {
+export function isTsCordSupport(userId: string | null | undefined): boolean {
     if (!userId) return false;
 
     const member = GuildMemberStore.getMember(GUILD_ID, userId);

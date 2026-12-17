@@ -8,7 +8,7 @@ import { getUserSettingLazy } from "@api/UserSettings";
 import { Heading } from "@components/Heading";
 import { Margins } from "@components/margins";
 import { Paragraph } from "@components/Paragraph";
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import definePlugin from "@utils/types";
 import { VoiceState } from "@vencord/discord-types";
 import { findByCodeLazy } from "@webpack";
@@ -63,8 +63,8 @@ export default definePlugin({
     name: "InstantScreenshare",
     description: "Instantly screenshare when joining a voice channel with support for desktop sources, windows, and video input devices (cameras, capture cards)",
     tags: ["Media", "Voice"],
-    authors: [Devs.HAHALOSAH, Devs.thororen, EquicordDevs.mart],
-    dependencies: ["EquicordToolbox"],
+    authors: [Devs.HAHALOSAH, Devs.thororen, TsCordDevs.mart],
+    dependencies: ["TsCordToolbox"],
     searchTerms: ["ScreenshareKeybind"],
     autoStartStream,
     settings,

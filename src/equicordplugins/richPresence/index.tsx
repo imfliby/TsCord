@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-import { Devs, EquicordDevs } from "@utils/constants";
+import { Devs, TsCordDevs } from "@utils/constants";
 import { Logger } from "@utils/Logger";
 import definePlugin, { ReporterTestable } from "@utils/types";
 
@@ -80,17 +80,17 @@ export default definePlugin({
     description: "Unified rich presence hub for AudioBookShelf, osu!, stats.fm, Jellyfin, Plex, Navidrome, and Gensokyo Radio.",
     tags: ["Activity"],
     authors: [
-        EquicordDevs.vmohammad,
+        TsCordDevs.vmohammad,
         Devs.AutumnVN,
-        EquicordDevs.Crxa,
+        TsCordDevs.Crxa,
         Devs.SerStars,
-        EquicordDevs.ZcraftElite,
-        EquicordDevs.qouesm,
+        TsCordDevs.ZcraftElite,
+        TsCordDevs.qouesm,
         Devs.RyanCaoDev,
-        EquicordDevs.Prince527,
+        TsCordDevs.Prince527,
         Devs.creations,
-        EquicordDevs.Star123451,
-        EquicordDevs.dev0xz02
+        TsCordDevs.Star123451,
+        TsCordDevs.dev0xz02
     ],
     reporterTestable: ReporterTestable.None,
 

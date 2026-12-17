@@ -11,7 +11,7 @@ import { plugins } from "@api/PluginManager";
 import { definePluginSettings } from "@api/Settings";
 import { HistoryIcon } from "@components/Icons";
 import { openPluginModal } from "@components/settings";
-import { EquicordDevs } from "@utils/constants";
+import { TsCordDevs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
 import { ChannelMessages } from "@vencord/discord-types";
 import { findByPropsLazy, findStoreLazy } from "@webpack";
@@ -414,7 +414,7 @@ function isActive(manager?: ScrollManager): boolean {
 export default definePlugin({
     name: "BetterBackreading",
     description: "Improve backreading with earlier message loading and less rubberbanding.",
-    authors: [EquicordDevs.Etorix],
+    authors: [TsCordDevs.Etorix],
     tags: ["Chat", "Utility"],
     dependencies: ["ChatInputButtonAPI"],
     settings,
