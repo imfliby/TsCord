@@ -10,7 +10,7 @@
 
 - Rebrand complet côté utilisateur : manifest navigateur, nom affiché, page À propos, données locales.
 - Toutes les fonctionnalités et plugins d'Equicord sont conservés.
-- **3 plugins maison en plus** : **Pomodoro** (`/pomo`), **MessageStats** (`/msgstats`) et **EmojiStats** (`/emojistats`).
+- **4 plugins maison en plus** : **Pomodoro** (`/pomo`), **MessageStats** (`/msgstats`), **EmojiStats** (`/emojistats`) et **AnyDecoration** (décos d'avatar 100% locales, seul toi les vois).
 - Les services upstream (cloud, icônes, sons, backend Equicloud) restent utilisés pour que tout fonctionne.
 
 ## Installation (extension navigateur)
